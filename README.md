@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=q7drd" alt="q7drd" /></a> </p>
 
-- 🌱 I’m currently learning **Web Development**
+
 
 - 📫 How to reach me **derda.ahmet16@gmail.com**
 
